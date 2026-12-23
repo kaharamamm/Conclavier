@@ -1,0 +1,35 @@
+# The Windows installer (H8, design/h8-other-people). Built on this computer
+# with `npm run dist`, into workspace/dist (never committed), unsigned and not
+# published: publishing is the owner's to decide. An installed copy keeps its
+# workspace in %APPDATA%\Conclavier, like `npm start`; a check of an installed
+# copy always passes --data-dir to a folder of its own.
+appId: games.mcvc.conclavier
+productName: Conclavier
+copyright: Copyright (c) 2026 Ahmet Kadir Zengin, doing business as MCVC Games
+directories:
+  output: dist
+# TypeScript runs as it is, which Node does not do inside an archive.
+asar: false
+files:
+  - main.mjs
+  - preload.cjs
+  - start.mjs
+  - package.json
+  - THIRD-PARTY-NOTICES.txt
+  - renderer/**
+  - src/**
+  - fixtures/**
+  - from: ..
+    to: .
+    filter:
+      - LICENSE
+      - NOTICE
+win:
+  icon: renderer/conclavier.ico
+  target: nsis
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: false
+  deleteAppDataOnUninstall: false
+  artifactName: Conclavier-Setup-${version}.exe

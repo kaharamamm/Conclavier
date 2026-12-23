@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="270" viewBox="-36 -17.5 217 135" fill="none" stroke="#3f8f7a" stroke-width="1.2" role="img" aria-label="Sample workspace wireframe">
+  <title>Sample workspace wireframe</title>
+  <!-- The drawing of the approved interface reference, 145 by 100, with room
+       around it so that it sits in a library card as it does there. -->
+  <rect x="2" y="2" width="141" height="96" rx="7"/>
+  <path d="M34 2v96M112 2v96M34 19h78"/>
+  <rect x="43" y="30" width="60" height="12" rx="3"/>
+  <rect x="43" y="51" width="43" height="25" rx="3"/>
+  <path d="M9 16h17M9 27h15M9 38h17M120 28h15M120 40h15M120 52h15"/>
+</svg>

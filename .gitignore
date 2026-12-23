@@ -1,0 +1,31 @@
+# Credentials and personal runtime state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.claude/settings.local.json
+CLAUDE.local.md
+.bridge/
+runtime/
+logs/
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+
+# Build and dependency artifacts
+node_modules/
+dist/
+release/
+coverage/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# An update's packages, beside the ones in use (D333)
+node_modules.next-*/
+node_modules.before-*/
+node_modules.gone-*/

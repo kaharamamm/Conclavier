@@ -1,0 +1,126 @@
+MCVC Games License 1.1
+
+Copyright (c) 2026 Ahmet Kadir Zengin, doing business as MCVC Games.
+All rights not expressly granted in this licence are reserved.
+
+1. Definitions
+   "Licensor" means Ahmet Kadir Zengin, doing business as MCVC Games, and any
+   successor in title or assignee of the rights in the software, including a
+   company to which those rights are transferred.
+   "The software" means the product named in the NOTICE file that comes with
+   this licence: its source code, object code, files, art, sounds, music,
+   text and other content, its documentation, and the programs and builds
+   made from them, in each released version.
+   "You" means the natural person, or the single legal entity, that uses the
+   software under this licence. A legal entity's employees and contractors
+   may use the software on its behalf and for its purposes.
+   "Use" means downloading, installing, running and displaying the software.
+   "Contribution" means any code, text, art, idea or other material you send
+   to the licensor for the software, including issues and pull requests.
+
+2. Grant. Subject to the terms of this licence, the licensor grants you a
+   worldwide, non-exclusive, royalty-free, non-transferable and
+   non-sublicensable licence to use the software on computers and devices
+   that you own or control, for any lawful purpose, including commercial
+   purposes such as paid live streams, published books, games or client
+   work that you make with the software.
+
+3. Reading and security research. You may read and study the source code to
+   understand how the software works, to assess its safety and security,
+   and to report problems, including security vulnerabilities, to the
+   licensor. Please report vulnerabilities privately first, to the contact
+   in the NOTICE file.
+
+4. Restrictions. Unless the licensor has given you prior written permission,
+   you may not:
+   a. modify, adapt, translate or create derivative works of the software or
+      any part of it;
+   b. reproduce, publish, distribute or make the software or any part of it
+      available to the public, except for installing it under section 2;
+   c. sell, rent, lease, lend, sublicense or otherwise commercialize the
+      software itself, or provide it to third parties as a hosted or managed
+      service;
+   d. remove, alter or obscure any copyright notice, credit, trademark,
+      NOTICE file or this licence;
+   e. circumvent or disable any licence check, technical protection,
+      anti-cheat or security measure of the software;
+   f. use the software, its code or its content to train, fine-tune or
+      evaluate machine-learning models.
+   Nothing in this licence restricts acts that applicable law permits
+   regardless of any licence, such as those allowed for computer programs
+   under article 38 of Law No. 5846 on Intellectual and Artistic Works.
+
+5. Contributions. You may suggest changes in the official repository as
+   issues or pull requests; a fork made on the hosting platform under its
+   terms may be used only for preparing such suggestions. By sending a
+   contribution, you grant the licensor a perpetual, irrevocable, worldwide,
+   non-exclusive, royalty-free licence, with the right to sublicense, to
+   reproduce, adapt, distribute, publish, communicate to the public and
+   otherwise exploit the contribution in any form and under any terms; you
+   confirm that the contribution is your own work or that you have the right
+   to grant this licence; and you agree that it may be used without naming
+   you, to the extent the law allows. The licensor need not accept or use
+   any contribution.
+
+6. Names and trademarks. This licence grants no right to use the names,
+   trademarks, logos, characters or trade dress of MCVC Games or of the
+   software, except to state truthfully that you use the software.
+
+7. Third-party components. Components made by others are licensed under
+   their own terms, listed in the NOTICE file or in the place it names.
+   Those terms govern those components, and this licence does not limit
+   what they allow.
+
+8. Your content. What you create with or while using the software, such as
+   your streams, worlds, stories, saves, settings, recordings and exported
+   files, belongs to you. The licensor claims no rights in it.
+
+9. Disclaimer of warranty. To the maximum extent permitted by applicable
+   law, the software is provided "as is" and "as available", without
+   warranty of any kind, express or implied, including warranties of
+   merchantability, fitness for a particular purpose, non-infringement and
+   uninterrupted or error-free operation.
+
+10. Limitation of liability. To the maximum extent permitted by applicable
+    law, the licensor is not liable for any indirect, incidental, special,
+    punitive or consequential damages, or for loss of profits, revenue, data
+    or goodwill, arising out of or in connection with the software or this
+    licence, even if advised of their possibility. Nothing in this licence
+    excludes or limits liability that cannot be excluded or limited under
+    applicable law, including liability for intent or gross negligence
+    (article 115 of the Turkish Code of Obligations No. 6098), or any right
+    a consumer has under mandatory law.
+
+11. Termination. If you breach this licence, the licensor may notify you in
+    writing. If you end the breach and remedy its effects within 30 days of
+    receiving the notice, your licence continues; this opportunity applies
+    to your first breach only. Otherwise, or on any later breach, your
+    licence ends automatically without further notice. When your licence
+    ends, you must stop using the software and delete all copies in your
+    possession or control. Sections 1, 5 and 7 to 16 survive termination.
+
+12. Versions. The licensor may publish new versions of this licence and may
+    release future versions of the software under different terms. Each
+    released version of the software remains available to you under the
+    licence it was released with.
+
+13. Governing law and jurisdiction. This licence is governed by the laws of
+    the Republic of Türkiye, excluding its conflict-of-laws rules. The
+    courts and enforcement offices of Ankara have exclusive jurisdiction,
+    without prejudice to any mandatory right of a consumer to bring
+    proceedings in their place of residence.
+
+14. Severability and waiver. If any provision of this licence is held
+    invalid or unenforceable, it shall be enforced to the maximum extent
+    permissible, and the remaining provisions remain in full force. The
+    licensor's failure or delay to enforce any provision is not a waiver.
+
+15. Entire licence. This licence is the complete licence for the software.
+    A separate written agreement with the licensor, such as a commercial
+    licence or a store's terms for a released game, applies in addition to
+    or instead of it, as that agreement states.
+
+16. Language and notices. This licence is written in English; any
+    translation is for convenience only, and the English text prevails.
+    Requests for written permission and other notices go to the contact in
+    the NOTICE file (at present mcvcgamesdev@gmail.com).

@@ -1,0 +1,14 @@
+Conclavier (until December 2026 Hermesona): the desktop workspace, bridge, control window, tools and libraries
+Copyright (c) 2026 Ahmet Kadir Zengin, doing business as MCVC Games
+Licensed under the MCVC Games License 1.1 (see LICENSE).
+Third-party parts and their licences: THIRD-PARTY-NOTICES.txt (in workspace/); for the bridge, each part's package.json
+
+Additional permission for this product. You may let the software change your
+own copy of it, through its upgrade feature, and use that copy yourself. You
+may not publish or pass on a changed copy. Asking, comparing and judging the
+answers of the AIs you connect, and letting them read the source code to work
+on your own copy, are ordinary use of the software and are not restricted by
+section 4.f.
+
+Contact (permissions, security reports): mcvcgamesdev@gmail.com
+No earlier release was published.

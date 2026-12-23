@@ -1,0 +1,45 @@
+{
+  "name": "conclavier-workspace",
+  "productName": "Conclavier",
+  "version": "0.1.0",
+  "author": {
+    "name": "MCVC Games",
+    "url": "https://mcvcgames.com/"
+  },
+  "contributors": [
+    {
+      "name": "Ahmet Kadir Zengin",
+      "url": "https://ahmetkadirzengin.com/"
+    }
+  ],
+  "private": true,
+  "description": "Conclavier: the local-first desktop workspace. Projects, conversations, files and an activity ledger, kept on this computer. A direct chat talks with Claude through the person's own Claude Code, on their Claude plan; the app holds no credential.",
+  "type": "module",
+  "main": "main.mjs",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node start.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:sandbox": "node test/sandbox.mjs",
+    "types": "tsc -p .",
+    "smoke": "node test/smoke/drive.mjs",
+    "smoke:requests": "node test/smoke/requests-drive.mjs",
+    "smoke:signin": "electron test/smoke/signin-run.mjs",
+    "smoke:codex": "node test/smoke/codex-drive.mjs",
+    "demo": "electron dev/demo.mjs",
+    "visual": "node test/smoke/visual-drive.mjs",
+    "visual:selfcheck": "node test/smoke/visual-selfcheck.mjs",
+    "notices": "node scripts/notices.mjs",
+    "dist": "npx --yes electron-builder@26.18.0 --win nsis --x64 && node scripts/setup-sum.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "electron": "45.2.0",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "sherpa-onnx-node": "2.0.4"
+  }
+}
