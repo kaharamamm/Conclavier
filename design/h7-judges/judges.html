@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermesona · H7 judges for a Team Lead run · design for approval</title>
+<link rel="stylesheet" href="../../workspace/renderer/style.css">
+<link rel="stylesheet" href="../team-chat/team-chat.css">
+<link rel="stylesheet" href="../h4-lead/h4.css">
+<link rel="stylesheet" href="../h5-projects/h5.css">
+<link rel="stylesheet" href="../h6-lead-app/app.css">
+<link rel="stylesheet" href="../h6-services/services.css">
+<link rel="stylesheet" href="../h6-ai-tools/tools.css">
+<link rel="stylesheet" href="../h7-parity/parity.css">
+<link rel="stylesheet" href="../h7-long-runs/long.css">
+<link rel="stylesheet" href="../h7-until-done/until.css">
+<link rel="stylesheet" href="judges.css">
+</head>
+<body class="board">
+<svg hidden><defs>
+<symbol id="scale" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M4 7h16M7 7l-3 7h6zM17 7l-3 7h6z"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+</defs></svg>
+<div class="board-wrap">
+<header>
+ <h1>H7 · Judges for a Team Lead run — design for your approval</h1>
+ <p>What you asked: when the lead says the work is done, judges of your choosing check it, each a new session every time so it is not biased, and “extremely strict” both ways: “if they see the task is good they need to be able to say it, no force on the approval or disapproval”. Your four answers (D310): judges check only when the lead says done, and again after a fix; the lead fixes or answers each finding, at most 2 judge rounds, then you decide; judges see the goal and the work, never the lead's report; on by default with your three.</p>
+ <p>The pictures use the app's real stylesheet. Names, numbers and texts are examples. What is marked <span class="mine">yours to approve</span> is a choice I made for the page that you have not been asked yet. Parts marked <span class="open">to check first</span> rest on behaviour not yet tried.</p>
+</header>
+
+<section class="board-section">
+ <h2>1 · HOW IT SHOULD FEEL</h2>
+ <div class="rules">
+  <div class="rule"><b>Someone else checks the work</b><span>Today the lead decides by itself that its team is done. With judges, AIs that did none of the work look at it before you do.</span></div>
+  <div class="rule"><b>Fresh eyes every time</b><span>Each judge is a new session with no history: it never sees the lead's report, the other judges, or what it said last round.</span></div>
+  <div class="rule"><b>“Approved” is a full answer</b><span>A finding counts only if it says where, what shows it and which part of your goal it breaks. Anything else is dropped before the lead sees it, so nothing is fixed just to give a judge something to say.</span></div>
+  <div class="rule"><b>Your AI time stays yours</b><span>Judging uses each AI's plan like any step. A judge at its limit, or down to the share of its week you keep, is skipped and you are told; it is never replaced by another.</span></div>
+ </div>
+</section>
+
+<section class="board-section">
+ <h2>2 · THE SETTINGS</h2>
+ <p>Settings, The lead, a new row under the run length. On at first with your three judges. Any AI that runs in Hermesona can judge, any model its own catalog lists, any effort; one judge is enough, five at most. <span class="mine">Yours to approve</span>: five at most, and the 2 rounds fixed rather than a setting, to keep the page short.</p>
+ <div class="pair">
+  <div>
+   <div class="length">
+    <div class="row"><span class="label">Judges check the finished work</span><span class="val"><span class="seg"><span class="on">On</span><span>Off</span></span><small>When the lead says the run is done, these judges look at the work against your goal. Each is a new session every time. The lead fixes or answers what they find; after 2 rounds you decide.</small></span></div>
+   </div>
+   <div class="judge-list" style="margin-top:12px">
+    <div class="judge-row"><span class="avatar ai-claude" style="width:22px;height:22px;font-size:9px">Cl</span><span>Claude<small>Opus 5.5 · medium effort</small></span><span class="jacts"><button class="quiet-btn">Change</button><button class="quiet-btn">Remove</button></span></div>
+    <div class="judge-row"><span class="avatar ai-chatgpt" style="width:22px;height:22px;font-size:9px">GP</span><span>ChatGPT<small>gpt-6.3-astra · medium effort</small></span><span class="jacts"><button class="quiet-btn">Change</button><button class="quiet-btn">Remove</button></span></div>
+    <div class="judge-row"><span class="avatar ai-gemini" style="width:22px;height:22px;font-size:9px">Ge</span><span>Gemini<small>gemini-4-neon · medium effort</small></span><span class="jacts"><button class="quiet-btn">Change</button><button class="quiet-btn">Remove</button></span></div>
+    <div class="add"><button class="quiet-btn">Add a judge</button></div>
+   </div>
+  </div>
+  <div>
+   <p class="cap">For one run: the plan card says who will judge. <span class="mine">Yours to approve</span>: “Change” there changes the judges of this run only, and can be pressed until the judging starts, so you can change your mind during a long run.</p>
+   <div class="plan-card"><div class="plan-head"><span class="avatar ai-claude" style="width:22px;height:22px;font-size:9px">Cl</span><b>Plan</b><span class="muted">by Claude · 3 milestones, 12 steps</span><span class="pill">Started 10:04</span></div>
+    <div class="milestone"><svg class="icon" style="width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2"><use href="#flag"/></svg>1 · OFFLINE MAP TILES<span class="pill">Now · 2 of 5 steps</span></div>
+    <div class="plan-foot"><span><svg class="icon" style="width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2;vertical-align:-2px"><use href="#scale"/></svg> Judged at the end by Claude, ChatGPT and Gemini</span><button class="quiet-btn">Change</button><button class="quiet-btn">Pause</button></div></div>
+   <p class="cap" style="margin-top:14px">How a run ends with judges.</p>
+   <div class="flow"><span class="box">The lead says done, the check passes</span><span class="arrow">→</span><span class="box">Judges, round 1</span><span class="arrow">→</span><span class="box">All approve: the report</span></div>
+   <div class="flow" style="margin-top:8px"><span class="box">A finding</span><span class="arrow">→</span><span class="box">The lead fixes or answers</span><span class="arrow">→</span><span class="box">Judges, round 2 (new sessions)</span><span class="arrow">→</span><span class="box">Still a finding: you decide</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="board-section">
+ <h2>3 · SCREENS, IN THE ORDER YOU MEET THEM</h2>
+ <div class="pair">
+  <div>
+   <p class="cap">A · The lead said done and the check passed: the judges work side by side, each card says what it is doing now.</p>
+   <div class="judges">
+    <div class="judge"><div class="top"><span class="avatar ai-claude" style="width:20px;height:20px;font-size:9px">Cl</span><span class="jname">Judge · Claude</span><span class="muted">Opus 5.5 · medium</span><span class="pill on">Judging</span></div><div class="doing">Reading src/maps/tiles.ts · 6 steps so far · 1 min 12 s</div></div>
+    <div class="judge"><div class="top"><span class="avatar ai-chatgpt" style="width:20px;height:20px;font-size:9px">GP</span><span class="jname">Judge · ChatGPT</span><span class="muted">gpt-6.3-astra · medium</span><span class="pill on">Judging</span></div><div class="doing">Looking at the running app · 4 steps so far · 58 s</div></div>
+    <div class="judge"><div class="top"><span class="avatar ai-gemini" style="width:20px;height:20px;font-size:9px">Ge</span><span class="jname">Judge · Gemini</span><span class="muted">gemini-4-neon · medium</span><span class="pill verdict-ok">Approved</span></div><div class="doing">Found nothing that keeps the goal from being met.</div></div>
+   </div>
+   <p class="cap" style="margin-top:16px">B · The verdicts. A finding shows where, what shows it and what it breaks. <span class="mine">Yours to approve</span>: only “Breaks the goal” goes back to the lead; “Small fault” findings are listed in the report for you and fixed only if you ask, so a run does not go round again for small things.</p>
+   <div class="judge"><div class="top"><span class="avatar ai-claude" style="width:20px;height:20px;font-size:9px">Cl</span><span class="jname">Judge · Claude</span><span class="muted">round 1</span><span class="pill verdict-no">1 finding</span></div>
+    <div class="finding"><span>Breaks</span><span><span class="tag blocks">Breaks the goal</span>“the map must work with no internet”</span><span>Where</span><span>src/maps/tiles.ts, line 88</span><span>Shows it</span><span>Tiles not in the cache are fetched from the network with no fallback; with the network off the app shows a blank map at zoom 14 and above.</span></div>
+    <div class="dropped">2 remarks left out: no place or evidence given.</div></div>
+  </div>
+  <div>
+   <p class="cap">C · The lead's answer to each finding, kept with it: fixed by a step, or not changed with its reason. A judge's finding the lead turns down is shown to you in the report.</p>
+   <div class="judge"><div class="top"><span class="avatar ai-claude" style="width:20px;height:20px;font-size:9px">Cl</span><span class="jname">Claude's finding · tiles with no internet</span><span class="pill">Round 1</span></div>
+    <div class="answer"><b>Fixed</b>by step 13, Gemini: tiles above zoom 13 are drawn from the nearest cached zoom level. The check passes.</div></div>
+   <div class="judge" style="margin-top:10px"><div class="top"><span class="avatar ai-chatgpt" style="width:20px;height:20px;font-size:9px">GP</span><span class="jname">ChatGPT's finding · the cache size</span><span class="pill">Round 1</span></div>
+    <div class="answer"><b>Not changed</b>The goal sets no limit on the cache, and 400 MB is the default of the library the brief chose.</div></div>
+   <p class="cap" style="margin-top:16px">D · After 2 rounds a judge still finds something that breaks the goal: the run stops and asks you. No answer: the run waits. Bring in stays your press, as today.</p>
+   <div class="ask-card"><div class="ask-head"><svg class="icon" style="width:16px;height:16px;stroke:var(--orange);fill:none;stroke-width:2"><use href="#scale"/></svg>The judges still find 1 thing after 2 rounds<span class="pill">Needs you</span></div>
+    <p>12 of 12 steps are done and the check passes. Round 2, new sessions: Claude and Gemini approved, ChatGPT found the cache still grows with no limit. The lead had answered that the goal sets none.</p>
+    <div class="ask-acts"><button class="primary">Accept the work</button><button class="quiet-btn">One more round</button><button class="quiet-btn">See the findings</button><small>No answer: the run waits</small></div></div>
+   <p class="cap" style="margin-top:16px">E · A judge at its limit, or down to the share you keep, is skipped and said. If every judge is skipped, the run ends as today, with a line saying it was not judged.</p>
+   <div class="event-line limit"><span class="mark"><svg><use href="#shield"/></svg></span><span><b>Gemini</b> did not judge: it is down to the 20% of its week you keep. <b>Judged by Claude and ChatGPT.</b></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="board-section">
+ <h2>4 · WHAT THE AIs ARE TOLD</h2>
+ <p>New text an AI reads, so it is yours to approve. The judges' text is the heart of this: the strictness is in it and in the form of the answer.</p>
+ <div class="told"><b>A judge, each round, a new session (its tools: read the work's files, the check's output, the running app; it changes nothing):</b> You are an independent judge of finished work. You did not do it and you will not fix it. Judge it only against what the person asked, quoted below: their goal, when it counts as done, and their own words. Look at the work itself with your tools: the files and changes, the output of the project's check, and the running app where there is one.<br><br>
+ Answer "approved" when the work does what was asked. That is a complete answer and often the right one: you are not judged by how much you find, and a finding that is not real costs the person time and money.<br><br>
+ Raise a finding only for something you have seen that makes the work fail what was asked: it does not do what the goal says, it breaks, it loses or exposes the person's data, or it is wrong where the person said how it must be. Give each finding where it is (a file and line, a test, a screen), what you saw that shows it, and which words of what was asked it breaks. Mark it "breaks the goal", or "small fault" when the goal is still met. Do not raise style, naming, taste, extra features, or anything the goal does not ask for. If you are not sure, check; if you still cannot show it, leave it out.<br><br>
+ Answer with JSON only: {"verdict": "approved" or "not approved", "findings": [{"where": "…", "seen": "…", "breaks": "…", "kind": "breaks the goal" or "small fault"}]}</div>
+ <div class="told"><b>The lead, when a judge found something that breaks the goal:</b> Independent judges looked at the finished work. These findings break the goal. For each one, either plan a step that fixes it, or say why it is not a fault, in "answers": [{"finding": number, "step": number} or {"finding": number, "reason": "…"}]. Change nothing they did not raise. When your steps are done, new judges will look at the work again.</div>
+</section>
+
+<section class="board-section">
+ <h2>5 · HOW IT WORKS, WHAT IS CHECKED FIRST, AND WHAT IS NOT IN IT</h2>
+ <div class="told">
+  <b>How it works.</b>
+  Judging starts where a run would end today as done: the lead reports the goal done and the project's check passes. Every judge of the round works side by side, in the run's copy, with read-only tools only; none is given another's verdict. A judge's answer is read strictly: a finding with no place, no evidence or no words of the goal it breaks is dropped and counted (“2 remarks left out”). If any finding breaks the goal, the lead gets every such finding, from every judge, and answers each; its fix steps run as any step. Then a new round, every judge a new session that has seen nothing before. After round 2, a finding that breaks the goal stops the run on your card. A run whose project lets the lead bring work in (D276) brings it in only after the judges approved or you accepted the work.
+  The judges are what Settings says when the run starts, or what you changed on its plan card. A judge's model and effort are checked against its AI's own catalog where the run starts and again when it judges (D294). Judging counts in the run's time and answers like any step.
+ </div>
+ <div class="told">
+  <b>To check first</b>: <span class="open">that each AI can look at the running app and read the copy with only read tools, as a step can with full tools today (Claude Code and Antigravity by their tool lists, Codex by a read-only profile)</span>; that a judge's answer comes back as JSON from all three; one real run in the check folder with a planted fault, to see that the judges find it, and one with none, to see that they approve.
+ </div>
+ <div class="told">
+  <b>Not in this piece:</b> judges for a plain chat or group chat answer; judging after every round; judges that fix things themselves; a score or ranking of the judges over time.
+ </div>
+</section>
+</div>
+</body>
+</html>

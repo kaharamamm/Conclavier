@@ -29,3 +29,6 @@ Thumbs.db
 node_modules.next-*/
 node_modules.before-*/
 node_modules.gone-*/
+
+# The private names tools/check-public.mjs looks for
+private-words.txt

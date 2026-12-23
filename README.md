@@ -103,6 +103,7 @@ npm start
 ```
 
 `npm test` runs the tests. They use stand-ins for the AIs and send nothing.
+How the code is laid out and how the work is done: [AGENTS.md](AGENTS.md).
 
 ## Licence
 
